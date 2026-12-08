@@ -3,6 +3,10 @@ title: "Tip: Container-Logs im Griff - warum das kubelet rotiert und nicht logro
 date: 2026-12-08 18:00:00 +0100
 categories: [kubernetes]
 tags: [k8s, kubelet, logging, kubeadm, ansible, de]
+mermaid: false
+published: true
+render_with_liquid: "false"
+permalink: /:year/:month/:day/:title:output_ext
 ---
 
 > "Disk full" ist auch nur ein anderes Wort für "Logging funktioniert".
